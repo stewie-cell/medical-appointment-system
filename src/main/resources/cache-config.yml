@@ -1,0 +1,4 @@
+# 缓存配置
+# 需要在 application.yml 中引入，或在 application.properties 中配置
+# spring.cache.type=redis
+# 使用 @EnableCaching 注解启用

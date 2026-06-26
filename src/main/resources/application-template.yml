@@ -1,0 +1,13 @@
+# ============================================================
+# 社区门诊预约挂号系统 - 配置模板
+# 使用时复制此文件为 application.yml，并替换环境变量
+# ============================================================
+
+spring:
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+  task:
+    scheduling:
+      pool:
+        size: 2

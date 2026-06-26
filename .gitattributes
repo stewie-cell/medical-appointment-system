@@ -1,0 +1,19 @@
+# Auto detect text files and use LF
+* text=auto
+# Java source
+*.java text diff=java
+# XML
+*.xml text
+# YAML
+*.yml text
+*.yaml text
+# Properties
+*.properties text
+# SQL
+*.sql text
+# Markdown
+*.md text
+# Shell
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
